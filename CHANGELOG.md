@@ -6,6 +6,8 @@ About → What's new shows it too.
 
 ## Unreleased
 
+## 0.79.0 — 2026-12-31
+
 A quick fix for everyone who uses Mandara's fonts in their other apps.
 
 ### Fixed
